@@ -1,5 +1,5 @@
 {
-  "data_through": "2026-12-06",
+  "data_through": "2026-12-07",
   "source": "bitcoin-data.com (free) + Bitstamp(200W/Pi/50W/lower-low) + CoinGecko(BTC.D)",
   "freshness": {
     "lag_days": 1,
@@ -8,10 +8,6 @@
   },
   "series": {
     "btcPrice": [
-      {
-        "d": "2026-08-09",
-        "v": 64864.9273
-      },
       {
         "d": "2026-08-10",
         "v": 63907.7479
@@ -487,13 +483,13 @@
       {
         "d": "2026-12-06",
         "v": 46334.58
+      },
+      {
+        "d": "2026-12-07",
+        "v": 47682.1212
       }
     ],
     "realizedPrice": [
-      {
-        "d": "2026-08-03",
-        "v": 52729.86
-      },
       {
         "d": "2026-08-04",
         "v": 52716.27
@@ -969,13 +965,13 @@
       {
         "d": "2026-11-30",
         "v": 52870.7
+      },
+      {
+        "d": "2026-12-01",
+        "v": 52826.96
       }
     ],
     "cvdd": [
-      {
-        "d": "2026-08-09",
-        "v": 13677.1
-      },
       {
         "d": "2026-08-10",
         "v": 13679.06
@@ -1451,13 +1447,13 @@
       {
         "d": "2026-12-06",
         "v": 14555.74
+      },
+      {
+        "d": "2026-12-07",
+        "v": 14578.79
       }
     ],
     "mvrvZscore": [
-      {
-        "d": "2026-08-03",
-        "v": 0.3559
-      },
       {
         "d": "2026-08-04",
         "v": 0.3764
@@ -1933,13 +1929,13 @@
       {
         "d": "2026-11-30",
         "v": 0.2192
+      },
+      {
+        "d": "2026-12-01",
+        "v": 0.2203
       }
     ],
     "mayerMultiple": [
-      {
-        "d": "2026-08-09",
-        "v": 0.9247
-      },
       {
         "d": "2026-08-10",
         "v": 0.9132
@@ -2415,13 +2411,13 @@
       {
         "d": "2026-12-06",
         "v": 0.6556
+      },
+      {
+        "d": "2026-12-07",
+        "v": 0.6729
       }
     ],
     "balancedPriceCowen": [
-      {
-        "d": "2026-08-09",
-        "v": 39012.46
-      },
       {
         "d": "2026-08-10",
         "v": 39015.29
@@ -2873,58 +2869,58 @@
       {
         "d": "2026-11-30",
         "v": 38702.09
+      },
+      {
+        "d": "2026-12-01",
+        "v": 38650.1
       }
     ]
   },
   "current": {
-    "btcPrice": 46334.58,
-    "realizedPrice": 52870.7,
-    "cvdd": 14555.74,
-    "mvrvZscore": 0.2192,
-    "mayerMultiple": 0.6556,
-    "balancedPriceCowen": 38702.09,
-    "btcDominance": 54.33
+    "btcPrice": 47682.1212,
+    "realizedPrice": 52826.96,
+    "cvdd": 14578.79,
+    "mvrvZscore": 0.2203,
+    "mayerMultiple": 0.6729,
+    "balancedPriceCowen": 38650.1,
+    "btcDominance": 55.24
   },
   "changes": {
     "btcPrice": {
-      "1wk": -22.36,
-      "1mo": -38.89,
-      "3mo": -41.4
+      "1wk": -19.98,
+      "1mo": -37.03,
+      "3mo": -39.22
     },
     "realizedPrice": {
-      "1wk": -0.47,
-      "1mo": -2.08,
-      "3mo": -0.26
+      "1wk": -0.46,
+      "1mo": -2.07,
+      "3mo": -0.4
     },
     "cvdd": {
-      "1wk": 2.76,
-      "1mo": 3.44,
-      "3mo": 5.7
+      "1wk": 2.89,
+      "1mo": 3.61,
+      "3mo": 5.86
     },
     "mvrvZscore": {
-      "1wk": -17.06,
-      "1mo": -71.34,
-      "3mo": -72.68
+      "1wk": 0.87,
+      "1mo": -71.92,
+      "3mo": -72.17
     },
     "mayerMultiple": {
-      "1wk": -21.33,
-      "1mo": -36.78,
-      "3mo": -42.15
+      "1wk": -19.28,
+      "1mo": -35.07,
+      "3mo": -40.06
     },
     "balancedPriceCowen": {
-      "1wk": -0.73,
-      "1mo": -3.13,
-      "3mo": -1.41
+      "1wk": -0.72,
+      "1mo": -3.12,
+      "3mo": -1.61
     }
   },
   "derived": {
     "ma200w": {
-      "current": 68489.11,
+      "current": 68505.99,
       "series": [
-        {
-          "d": "2026-08-10",
-          "v": 63763.43
-        },
         {
           "d": "2026-08-11",
           "v": 63795.21
@@ -3399,20 +3395,20 @@
         },
         {
           "d": "2026-12-07",
-          "v": 68489.11
+          "v": 68488.64
+        },
+        {
+          "d": "2026-12-08",
+          "v": 68505.99
         }
       ]
     },
     "piCycle": {
-      "ma111": 75142.41,
-      "ma350x2": 146649.93,
-      "ratio": 0.5124,
+      "ma111": 74940.49,
+      "ma350x2": 146418.28,
+      "ratio": 0.5118,
       "triggered": false,
       "series_ratio": [
-        {
-          "d": "2026-08-10",
-          "v": 0.4108
-        },
         {
           "d": "2026-08-11",
           "v": 0.4107
@@ -3888,18 +3884,18 @@
         {
           "d": "2026-12-07",
           "v": 0.5124
+        },
+        {
+          "d": "2026-12-08",
+          "v": 0.5118
         }
       ]
     },
-    "bitstamp_through": "2026-12-07",
+    "bitstamp_through": "2026-12-08",
     "history_days": 2000,
     "ma50w": {
       "current": 72997.05,
       "series": [
-        {
-          "d": "2026-08-10",
-          "v": 83374.16
-        },
         {
           "d": "2026-08-11",
           "v": 83374.16
@@ -4375,13 +4371,17 @@
         {
           "d": "2026-12-07",
           "v": 72997.05
+        },
+        {
+          "d": "2026-12-08",
+          "v": 72997.05
         }
       ],
       "live": {
-        "d": "2026-12-07",
+        "d": "2026-12-08",
         "closesOn": "2026-12-13",
-        "price": 48061.84,
-        "maIfClosedNow": 72200.89,
+        "price": 47538.91,
+        "maIfClosedNow": 72190.43,
         "breakeven": 72693.52,
         "wouldBeAbove": false
       },
@@ -4422,18 +4422,18 @@
       "minLowDate": "2026-12-05",
       "minClose": 43025.04,
       "minCloseDate": "2026-12-05",
-      "lastDate": "2026-12-07",
-      "lastClose": 48061.84,
-      "daysHeld": 159,
+      "lastDate": "2026-12-08",
+      "lastClose": 47538.91,
+      "daysHeld": 160,
       "daysTotal": 183,
-      "daysLeft": 24,
-      "progress": 0.8689,
-      "ddToWick": 0.2013,
-      "ddToRound": 0.186,
+      "daysLeft": 23,
+      "progress": 0.8743,
+      "ddToWick": 0.2145,
+      "ddToRound": 0.199,
       "expired": false
     },
     "decision": {
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "kolLines": {
         "fage_weighted_cost": {
           "v": 79600.0,
@@ -4465,13 +4465,13 @@
         },
         "dumpPctFromHigh": -50.44,
         "rallyHigh": {
-          "d": "2026-12-06",
-          "v": 47278.22,
-          "pctOffDumpLow": 15.93
+          "d": "2026-12-07",
+          "v": 48730.0,
+          "pctOffDumpLow": 19.49
         },
         "brokeDumpLow": false,
         "deadline": "2026-09-22",
-        "daysLeft": -76,
+        "daysLeft": -77,
         "precedents": [
           {
             "year": 2014,
@@ -4529,43 +4529,43 @@
         "precedentsReached": "4/4"
       },
       "volume": {
-        "asOfClose": "2026-12-06",
-        "lastVolume": 3089.2,
-        "mean30": 2182.9,
-        "z": 0.44,
+        "asOfClose": "2026-12-07",
+        "lastVolume": 3812.5,
+        "mean30": 2294.5,
+        "z": 0.73,
         "spike": false,
         "spikeThreshold": 2.0,
-        "up10dVolume": 5403.1,
-        "down10dVolume": 28273.4,
-        "upDownVolRatio": 0.19,
+        "up10dVolume": 9215.6,
+        "down10dVolume": 26867.2,
+        "upDownVolRatio": 0.34,
         "source": "Bitstamp BTC/USD 日線",
-        "clvPressure5d": 35.8,
-        "clvPressure20d": 41.8,
+        "clvPressure5d": 38.9,
+        "clvPressure20d": 41.9,
         "clvNote": "CLV 加權量能 0–100（50 中性，>50 買壓）；非真實 taker 拆分，僅方向參考",
-        "bitstampBuyPct": 53.4,
-        "bitstampAsOf": "2026-12-07",
-        "bitstampTrades": 114080,
-        "bitstampBuyPct5d": 51.3,
+        "bitstampBuyPct": 51.7,
+        "bitstampAsOf": "2026-12-08",
+        "bitstampTrades": 126055,
+        "bitstampBuyPct5d": 51.8,
         "bitstampSource": "Bitstamp 近 24h 逐筆成交 type 0/1（主動買 vs 主動賣），逐日累積",
-        "bitstampHistoryDays": 89,
+        "bitstampHistoryDays": 90,
         "live": {
-          "d": "2026-12-07",
-          "volumeSoFar": 867.9,
+          "d": "2026-12-08",
+          "volumeSoFar": 732.4,
           "note": "今日(UTC)未收盤，量能仍在累積，不計入 z-score"
         }
       },
       "ma200d": {
-        "ma200d": 70701.82,
-        "lastClose": 46405.63,
-        "aboveBy": -34.36,
+        "ma200d": 70551.1,
+        "lastClose": 47408.34,
+        "aboveBy": -32.8,
         "closesAboveStreak": 0,
         "testWindowDays": 14,
         "note": "Cowen 8/21 檢查點：第一次回檔能否守住 200D 兩週（2019 守不住→創新低；2023 守住→轉多）"
       },
       "bands": {
         "asOfClose": {
-          "d": "2026-12-06",
-          "c": 46405.63
+          "d": "2026-12-07",
+          "c": 47408.34
         },
         "minLowSinceRefHigh": 40782.16,
         "minLowIncludingLive": 40782.16,
@@ -4576,7 +4576,7 @@
             "lo": 72000.0,
             "hi": 75000.0,
             "touched": true,
-            "needPctFromLast": 61.62,
+            "needPctFromLast": 58.2,
             "fromRefHighPct": [
               -12.49,
               -8.85
@@ -4590,7 +4590,7 @@
             "lo": 70000.0,
             "hi": 72000.0,
             "touched": true,
-            "needPctFromLast": 55.15,
+            "needPctFromLast": 51.87,
             "fromRefHighPct": [
               -14.93,
               -12.49
@@ -4604,7 +4604,7 @@
             "lo": 0.0,
             "hi": 70000.0,
             "touched": true,
-            "needPctFromLast": 50.84,
+            "needPctFromLast": 47.65,
             "fromRefHighPct": [
               null,
               -14.93
