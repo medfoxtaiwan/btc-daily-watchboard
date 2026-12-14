@@ -664,6 +664,13 @@
       "sell": 305.75,
       "buyPct": 56.6,
       "trades": 20705
+    },
+    {
+      "d": "2026-12-14",
+      "buy": 611.77,
+      "sell": 469.47,
+      "buyPct": 56.6,
+      "trades": 26598
     }
   ],
   "note": "Bitstamp 近 24h 逐筆成交的主動買/賣拆分；自部署日起逐日累積（Binance takerBuyBaseVolume 在美國 runner 被 HTTP 451 封鎖，故走此源）"
